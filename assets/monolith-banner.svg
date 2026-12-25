@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="Muhammad Haseeb Zahid — AI Systems, Omnichannel Platforms and Mobile Engineering">
+  <defs>
+    <linearGradient id="ha-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#08080A" />
+      <stop offset="52%" stop-color="#0F0F14" />
+      <stop offset="100%" stop-color="#08080A" />
+    </linearGradient>
+    <radialGradient id="ha-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF4D1A" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#FF4D1A" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#08080A" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ha-copper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF4D1A" stop-opacity="0" />
+      <stop offset="32%" stop-color="#FF4D1A" stop-opacity="0.95" />
+      <stop offset="68%" stop-color="#F1ECE1" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#FF4D1A" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="ha-champagne" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#CFC6B4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#CFC6B4" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#CFC6B4" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="ha-slab-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1E27" />
+      <stop offset="100%" stop-color="#111116" />
+    </linearGradient>
+    <linearGradient id="ha-slab-copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#311811" />
+      <stop offset="100%" stop-color="#141114" />
+    </linearGradient>
+    <pattern id="ha-grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#E8DFCF" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+    <style>
+      .ha-wave-1 { stroke-dasharray: 20 10; animation: haFlow 3.8s linear infinite; }
+      .ha-wave-2 { stroke-dasharray: 10 14; animation: haFlowRev 6.2s linear infinite; }
+      .ha-beam { stroke-dasharray: 6 10; animation: haBeam 2.4s linear infinite; }
+      .ha-pulse { transform-origin: 70px 58px; animation: haPulse 2.2s ease-in-out infinite; }
+      .ha-layer-1 { animation: haFloat1 4.8s ease-in-out infinite; }
+      .ha-layer-2 { animation: haFloat2 4.8s ease-in-out infinite; }
+      .ha-layer-3 { animation: haFloat3 4.8s ease-in-out infinite; }
+      .ha-orbit { animation: haOrbit 5.6s ease-in-out infinite; }
+      @keyframes haFlow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -120; } }
+      @keyframes haFlowRev { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 96; } }
+      @keyframes haBeam { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -64; } }
+      @keyframes haPulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.35; transform: scale(0.78); } }
+      @keyframes haFloat1 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-9px); } }
+      @keyframes haFloat2 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      @keyframes haFloat3 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2px); } }
+      @keyframes haOrbit { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  
+  <rect width="1200" height="350" rx="20" fill="url(#ha-bg)" />
+  <rect width="1200" height="350" rx="20" fill="url(#ha-grid)" />
+  <circle cx="990" cy="156" r="175" fill="url(#ha-glow)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="348.5" rx="19.5" fill="none" stroke="#E8DFCF" stroke-opacity="0.15" stroke-width="1.5" />
+
+  
+  <path class="ha-wave-2" d="M 0 254 Q 160 202, 320 254 T 640 254 T 960 254 T 1280 254" fill="none" stroke="url(#ha-champagne)" stroke-width="1.4" />
+  <path class="ha-wave-1" d="M 0 270 Q 170 218, 340 270 T 680 270 T 1020 270 T 1360 270" fill="none" stroke="url(#ha-copper)" stroke-width="2.3" />
+
+  
+  <line class="ha-beam" x1="990" y1="28" x2="990" y2="270" stroke="#FF4D1A" stroke-opacity="0.6" stroke-width="1.5" />
+
+  
+  <circle class="ha-orbit" cx="876" cy="112" r="2.5" fill="#FF4D1A" />
+  <circle class="ha-orbit" cx="1104" cy="126" r="2.2" fill="#4ADE80" />
+  <circle class="ha-orbit" cx="892" cy="212" r="2" fill="#F1ECE1" />
+  <circle class="ha-orbit" cx="1096" cy="216" r="2.5" fill="#FF4D1A" />
+
+  
+  <g class="ha-layer-3">
+    <path d="M 904 206 L 990 246 L 990 258 L 904 218 Z" fill="#0B0B0F" stroke="#E8DFCF" stroke-opacity="0.18" stroke-width="1" />
+    <path d="M 1076 206 L 990 246 L 990 258 L 1076 218 Z" fill="#13131A" stroke="#E8DFCF" stroke-opacity="0.18" stroke-width="1" />
+    <path d="M 990 166 L 1076 206 L 990 246 L 904 206 Z" fill="url(#ha-slab-top)" stroke="#E8DFCF" stroke-opacity="0.26" stroke-width="1.2" />
+  </g>
+
+  
+  <g class="ha-layer-2">
+    <path d="M 904 152 L 990 192 L 990 204 L 904 164 Z" fill="#0E0E13" stroke="#CFC6B4" stroke-opacity="0.28" stroke-width="1" />
+    <path d="M 1076 152 L 990 192 L 990 204 L 1076 164 Z" fill="#181822" stroke="#CFC6B4" stroke-opacity="0.28" stroke-width="1" />
+    <path d="M 990 112 L 1076 152 L 990 192 L 904 152 Z" fill="url(#ha-slab-top)" stroke="#CFC6B4" stroke-opacity="0.42" stroke-width="1.3" />
+  </g>
+
+  
+  <g class="ha-layer-1">
+    <path d="M 904 98 L 990 138 L 990 150 L 904 110 Z" fill="#1D100D" stroke="#FF4D1A" stroke-opacity="0.7" stroke-width="1" />
+    <path d="M 1076 98 L 990 138 L 990 150 L 1076 110 Z" fill="#2E1610" stroke="#FF4D1A" stroke-opacity="0.7" stroke-width="1" />
+    <path d="M 990 58 L 1076 98 L 990 138 L 904 98 Z" fill="url(#ha-slab-copper)" stroke="#FF4D1A" stroke-opacity="0.95" stroke-width="1.6" />
+    <circle cx="990" cy="98" r="4.5" fill="#FF4D1A" />
+  </g>
+
+  
+  <circle class="ha-pulse" cx="70" cy="58" r="5" fill="#4ADE80" />
+  <text x="86" y="62" fill="#CFC6B4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2.4">
+    SOFTWARE ENGINEER · META VERIFIED TECH PROVIDER
+  </text>
+
+  
+  <text x="64" y="130" fill="#F1ECE1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.6">
+    Muhammad Haseeb Zahid
+  </text>
+  <text x="66" y="172" fill="#CFC6B4" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="23.5">
+    AI Agents, Omnichannel Automation &amp; Cross-Platform Mobile Systems.
+  </text>
+
+  
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.1">
+    <rect x="64" y="200" width="166" height="28" rx="6" fill="#15151B" stroke="#FF4D1A" stroke-opacity="0.5" />
+    <text x="147" y="218" text-anchor="middle" fill="#FF4D1A">WHATSAPP &amp; VOICE AI</text>
+
+    <rect x="242" y="200" width="186" height="28" rx="6" fill="#15151B" stroke="#E8DFCF" stroke-opacity="0.2" />
+    <text x="335" y="218" text-anchor="middle" fill="#F1ECE1">IMPERA OMNICHANNEL</text>
+
+    <rect x="440" y="200" width="174" height="28" rx="6" fill="#15151B" stroke="#E8DFCF" stroke-opacity="0.2" />
+    <text x="527" y="218" text-anchor="middle" fill="#CFC6B4">FORESEEME AI/ML</text>
+
+    <rect x="626" y="200" width="138" height="28" rx="6" fill="#15151B" stroke="#4ADE80" stroke-opacity="0.35" />
+    <text x="695" y="218" text-anchor="middle" fill="#4ADE80">FULL-STACK</text>
+  </g>
+
+  
+  <line x1="64" y1="298" x2="1136" y2="298" stroke="#E8DFCF" stroke-opacity="0.1" stroke-width="1" />
+  <text x="64" y="325" fill="#FF4D1A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" letter-spacing="1.8">
+    HASEEBAUTOMATES.SYSTEMS
+  </text>
+  <text x="1136" y="325" text-anchor="end" fill="#7F7B72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.5">
+    NEXT.JS · FLUTTER · PYTHON · META CLOUD API · N8N
+  </text>
+</svg>
